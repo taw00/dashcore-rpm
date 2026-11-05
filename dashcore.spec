@@ -32,8 +32,8 @@ Summary: A global payments network and decentralized application (dapp) platform
 %global _pkgrel 1
 %global _pkgrel_iftestbuild 0.1
 # Use buildQualifer if the dev team includes things like rc1 in the filename
-%undefine buildQualifier
 %global buildQualifier rc.6
+%undefine buildQualifier
 
 # Some versions of dashcore don't include dash-util or dash-util.1.gz for some
 # reasons. This flag exists to support that. Normally, this should be a 1.
@@ -946,6 +946,10 @@ test -f %{_bindir}/firewall-cmd && firewall-cmd --reload --quiet || true
 #   * Dash Masternode Tool: https://github.com/Bertrand256/dash-masternode-tool
 
 %changelog
+* Thu Nov 5 2026 Todd Warner <t0dd_at_protonmail.com> 24.0.0-1.rp.taw
+* Thu Nov 5 2026 Todd Warner <t0dd_at_protonmail.com> 24.0.0-0.1.rp.testing.taw
+  - (repackaged) https://github.com/dashpay/dash/releases/tag/v24.0.0
+
 * Tue Nov 3 2026 Todd Warner <t0dd_at_protonmail.com> 24.0.0-0.1.rc.6.rp.taw
   - (repackaged) https://github.com/dashpay/dash/releases/tag/v24.0.0-rc.6
 

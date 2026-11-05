@@ -59,12 +59,13 @@
   </provides>
 
   <releases>
-      <release version="24.0.0-rc.6" date="2026-11-02" />
-      <release version="24.0.0-rc.5" date="2026-10-30" />
-      <release version="24.0.0-rc.4" date="2026-10-19" />
-      <release version="24.0.0-rc.3" date="2026-10-07" />
-      <release version="24.0.0-rc.2" date="2026-09-30" />
-      <release version="24.0.0-rc.1" date="2026-09-24" />
+      <release version="24.0.0" type="stable" date="2026-11-05" />
+      <release version="24.0.0-rc.6" type="development" date="2026-11-02" />
+      <release version="24.0.0-rc.5" type="development" date="2026-10-30" />
+      <release version="24.0.0-rc.4" type="development" date="2026-10-19" />
+      <release version="24.0.0-rc.3" type="development" date="2026-10-07" />
+      <release version="24.0.0-rc.2" type="development" date="2026-09-30" />
+      <release version="24.0.0-rc.1" type="development" date="2026-09-24" />
       <release version="23.1.10" date="2026-11-02" />
       <release version="23.1.9" date="2026-10-29" />
       <release version="23.1.8" date="2026-08-03" />
@@ -102,9 +103,9 @@
       <release version="0.16.1.1" date="2020-11-17" />
       <release version="0.16.1.0" date="2020-11-14" />
       <release version="0.16.0.1" date="2020-09-30" />
-      <release version="0.16.0.0-rc3" date="2020-09-14" />
-      <release version="0.16.0.0-rc2" date="2020-07-02" />
-      <release version="0.16.0.0-rc1" date="2020-06-11" />
+      <release version="0.16.0.0-rc3" type="development" date="2020-09-14" />
+      <release version="0.16.0.0-rc2" type="development" date="2020-07-02" />
+      <release version="0.16.0.0-rc1" type="development" date="2020-06-11" />
       <release version="0.15.0.0" date="2020-02-19" />
       <release version="0.14.0.5" date="2019-12-07" />
       <release version="0.14.0.4" date="2019-11-22" />
