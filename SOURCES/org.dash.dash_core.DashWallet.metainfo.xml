@@ -59,6 +59,7 @@
   </provides>
 
   <releases>
+      <release version="24.0.1" type="stable" date="2026-11-13" />
       <release version="24.0.0" type="stable" date="2026-11-05" />
       <release version="24.0.0-rc.6" type="development" date="2026-11-02" />
       <release version="24.0.0-rc.5" type="development" date="2026-10-30" />
