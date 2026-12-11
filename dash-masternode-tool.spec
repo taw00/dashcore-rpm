@@ -52,13 +52,13 @@ Summary: Manage and collateralize a Dash Masternode with a hardware wallet
 
 # VERSION
 %define vermajor 0.9
-%define verminor 42
+%define verminor 43
 Version: %{vermajor}.%{verminor}
 
 # RELEASE
 %define _pkgrel 1
 %if %{isTestBuild}
-  %define _pkgrel 0.3
+  %define _pkgrel 0.1
 %endif
 
 # MINORBUMP
@@ -320,6 +320,10 @@ exit 0
 
 
 %changelog
+* Fri Dec 11 2026 Todd Warner <t0dd_at_protonmail.com> 0.9.43-1.rp.taw
+* Fri Dec 11 2026 Todd Warner <t0dd_at_protonmail.com> 0.9.43-0.1.testing.rp.taw
+  - https://github.com/Bertrand256/dash-masternode-tool/releases/tag/v0.9.43
+
 * Sun Sep 6 2026 Todd Warner <t0dd_at_protonmail.com> 0.9.42-1.rp.taw
 * Sun Sep 6 2026 Todd Warner <t0dd_at_protonmail.com> 0.9.42-0.3.testing.rp.taw
   - https://github.com/Bertrand256/dash-masternode-tool/releases/tag/v0.9.42
