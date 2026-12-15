@@ -28,7 +28,7 @@ Summary: A global payments network and decentralized application (dapp) platform
 %global isTestBuild 1
 %global verX 24
 %global verY 0
-%global verZ 6
+%global verZ 7
 %global _pkgrel 1
 %global _pkgrel_iftestbuild 0.1
 # Use buildQualifer if the dev team includes things like rc1 in the filename
@@ -946,6 +946,10 @@ test -f %{_bindir}/firewall-cmd && firewall-cmd --reload --quiet || true
 #   * Dash Masternode Tool: https://github.com/Bertrand256/dash-masternode-tool
 
 %changelog
+* Tue Dec 15 2026 Todd Warner <t0dd_at_protonmail.com> 24.0.7-1.rp.taw
+* Tue Dec 15 2026 Todd Warner <t0dd_at_protonmail.com> 24.0.7-0.1.rp.testing.taw
+  - (repackaged) https://github.com/dashpay/dash/releases/tag/v24.0.7
+  
 * Thu Dec 10 2026 Todd Warner <t0dd_at_protonmail.com> 24.0.6-1.rp.taw
 * Thu Dec 10 2026 Todd Warner <t0dd_at_protonmail.com> 24.0.6-0.1.rp.testing.taw
   - (repackaged) https://github.com/dashpay/dash/releases/tag/v24.0.6
